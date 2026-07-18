@@ -1,0 +1,6 @@
+{
+  "name": "Sara AI",
+  "description": "Sara - Advanced Real-Time AI Voice Assistant, a charming, intelligent and responsive female companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
